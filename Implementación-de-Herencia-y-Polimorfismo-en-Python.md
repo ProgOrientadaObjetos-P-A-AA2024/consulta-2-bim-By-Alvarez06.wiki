@@ -28,3 +28,15 @@ Gracias al ejemplo básico visto, podemos apreciar con mayor facilidad algunas d
 * Podemos ver como nos permite colocar constructores para darle valores a los atributos de la clase 
 * Así como crear funciones que será implementadas por las clases que se extiendan de la clase padre.
 * Además podemos apreciar como al llamar a estos en el **main**, se hace de una manera muy parecida, escribiendo el nombre del objeto creado junto con un punto (.) y seguido de la función a llamar
+
+## Implementación de "super()" para el acceso a la Clase Padre
+En este segundo ejemplo a continuación, se demuestra el uso de la función **"super()"** para acceder a métodos de la clase base en Python, destacando la importancia de la reutilización de código y la organización jerárquica en la programación orientada a objetos.
+Primero se procede con la creación de la **Clase Padre**, en este caso "Persona". La clase Persona se define con un constructor "(__init__)" que inicializa los atributos nombre y edad. Además, contiene un método "mostrar_info" que imprime la información de la persona, es decir, sus dos atributos antes mencionados.
+
+![image](https://github.com/user-attachments/assets/0f14ede7-55ba-4af5-8be3-b31eaa5b07e7)
+
+Seguido, creamos una clase la cual va a heredar de Persona. La clase **Estudiante** hereda de "Persona" y extiende su funcionalidad añadiendo el atributo "carnet". En el constructor de Estudiante, se utiliza la función super() para invocar el constructor de la clase base y así inicializar los atributos nombre y edad, agregando también como parámetro en el constructor el atributo propio de la clase. Además, Estudiante redefine el método "**mostrar_info**" para incluir la matrícula del estudiante, pero también llama al método mostrar_info de la clase base usando super() para evitar la duplicación de código.
+
+![image](https://github.com/user-attachments/assets/2801d983-ddbe-432c-97ef-3bf213716087)
+
+Podemos apreciar así como, al igual que Java, Python nos permite el uso de las funciones de la clase Padre, así como sobreescribir en ellos utilizando la función "super()"
