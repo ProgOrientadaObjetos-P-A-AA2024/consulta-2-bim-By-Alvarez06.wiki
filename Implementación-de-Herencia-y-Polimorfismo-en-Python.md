@@ -44,7 +44,7 @@ Podemos apreciar así como, al igual que Java, Python nos permite el uso de las 
 # Ejemplo de Polimorfismo en Python
 El polimorfismo es una técnica en la programación orientada a objetos que permite que diferentes objetos respondan de manera única a la misma llamada de método. En Python, esto se facilita mediante el uso de clases y funciones, lo que aumenta considerablemente la flexibilidad de nuestras implementaciones.
 
-Para ilustrar este concepto, consideremos un ejemplo. Imaginemos una clase **`Figura`** que contiene un _**método abstracto `area()`.**_ La intención de esta clase es que cualquier figura que deseemos modelar, ya sea un cuadrado, un círculo, un triángulo, etc., siempre tendrá una propiedad de área. Así, podemos crear una clase `Cuadrado` que herede de `Figura` y proporcione su propia implementación del método `area()`, calculando el área del cuadrado. De manera similar, podemos hacerlo para otras figuras como un `Círculo` o un `Triángulo`.
+Para ilustrar este concepto, consideremos un ejemplo. Imaginemos una clase **"Figura"** que contiene un _**método abstracto "area()".**_ La intención de esta clase es que cualquier figura que deseemos modelar, ya sea un cuadrado, un círculo, un triángulo, etc., siempre tendrá una propiedad de área. Así, podemos crear una clase "Cuadrado" que herede de "Figura" y proporcione su propia implementación del método "area()", calculando el área del cuadrado. De manera similar, podemos hacerlo para otras figuras como un "Círculo" o un "Triángulo".
 
 ![image](https://github.com/user-attachments/assets/356595d8-c1ff-468b-80de-86f2bfbbc786)
 
