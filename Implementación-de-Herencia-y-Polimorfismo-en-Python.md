@@ -24,3 +24,7 @@ Para el uso de estas clases, se crean instancias de las clases extendidas "Perro
 
 ![image](https://github.com/user-attachments/assets/490c1785-b10c-4620-9490-d5c66e013c30)
 
+Gracias al ejemplo básico visto, podemos apreciar con mayor facilidad algunas de las características que comparte el lenguaje de programación Python con el lenguaje al que estamos más familiarizados como lo es JAVA:
+* Podemos ver como nos permite colocar constructores para darle valores a los atributos de la clase 
+* Así como crear funciones que será implementadas por las clases que se extiendan de la clase padre.
+* Además podemos apreciar como al llamar a estos en el **main**, se hace de una manera muy parecida, escribiendo el nombre del objeto creado junto con un punto (.) y seguido de la función a llamar
