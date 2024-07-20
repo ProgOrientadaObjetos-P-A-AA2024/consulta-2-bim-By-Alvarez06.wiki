@@ -64,7 +64,7 @@ Una vez analizado el uso y codificación de los conceptos de herencia y polimorf
 * Java: Las subclases pueden sobrescribir los métodos de la clase base para ofrecer una implementación específica.
 * Python: Las subclases pueden redefinir los métodos de la clase base para proporcionar su propia implementación.
 4. Interfaces y Métodos Abstractos
-Java: Las interfaces y las clases abstractas permiten definir métodos que deben ser implementados por las clases derivadas.
-El módulo **ABC** (abstract method) permite definir métodos abstractos que deben ser implementados por las clases derivadas.
+* Java: Las interfaces y las clases abstractas permiten definir métodos que deben ser implementados por las clases derivadas.
+* Python: El módulo **ABC** (abstract method) permite definir métodos abstractos que deben ser implementados por las clases derivadas.
 
 Podemos concluir entonces que, aunque Java y Python tienen diferencias en la sintaxis y algunas características del lenguaje, ambos soportan el polimorfismo de manera similar a través de la herencia, la sobreescritura de métodos y el uso de interfaces o métodos abstractos. Esto permite diseñar sistemas flexibles y extensibles en ambos lenguajes.
