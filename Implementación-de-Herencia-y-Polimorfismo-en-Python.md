@@ -12,8 +12,15 @@ En Python, también es posible acceder a los métodos heredados de la clase base
 A continuación en este primer ejemplo, se ilustra el concepto de herencia básica en Python mediante la creación de una clase base denominada **Animal** y dos clases derivadas denominadas **Perro y Gato**. La herencia permite que las clases derivadas hereden atributos y métodos de la clase base, proporcionando una estructura que facilita la reutilización de código y la organización jerárquica.
 
 Clase Base: Animal
-La clase Animal se define con un constructor (__init__) que inicializa el atributo nombre. Además, contiene un método abstracto hacer_sonido, el cual no está implementado en la clase base y se espera que las clases derivadas lo implementen.
+La clase Animal se define con un constructor **(__init__)** que inicializa el atributo nombre. Además, contiene un método abstracto hacer_sonido, el cual no está implementado en la clase base y se espera que las clases derivadas lo implementen.
+
 ![image](https://github.com/user-attachments/assets/668eba47-f038-4775-8d42-f182d6e987b2)
 
 Una vez creada la clase base o también llamada **clase padre**, se crean las clases Perro y Gato, las cuales heredan de la clase Animal. Ambas clases implementan el método "hacer_sonido", proporcionando su propia versión del método. Se puede apreciar que para dar a entender que estas clases se extienden o heredan de Animal, se crea la clase seguido de el nombre de la clase padre en paréntesis.
+
 ![image](https://github.com/user-attachments/assets/2a932014-043c-45de-a7ce-036f412ffb1b)
+
+Para el uso de estas clases, se crean instancias de las clases extendidas "Perro" y "Gato" y se utiliza tantos los constructores como los métodos heredados:
+
+![image](https://github.com/user-attachments/assets/490c1785-b10c-4620-9490-d5c66e013c30)
+
